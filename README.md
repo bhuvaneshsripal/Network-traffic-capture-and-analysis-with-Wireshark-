@@ -41,7 +41,7 @@ Start the capture, apply filters (like http, tcp, ip.addr == x.x.x.x) to analyze
 
 # 2. Start Capturing Packets
 
-<img width="1041" height="400" alt="image" src="https://github.com/user-attachments/assets/fea6b7b3-897d-4783-b58a-d826e2cda545" />
+<img width="954" height="1020" alt="image" src="https://github.com/user-attachments/assets/9b7d9478-72bd-4a0b-aade-8e869f7fd01c" />
 
 
 
